@@ -1,16 +1,31 @@
-## Hi there 👋
+# Greetings, I'm GentleSprocket35
 
-<!--
-**GentleSprocket35/GentleSprocket35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Turning coffee into commits. Software developer.
 
-Here are some ideas to get you started:
+> Hi, I'm an open-source maintainer. Bulgarian & Greek speaker. Writes Python & SQL. Loves manga.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I debug better after coffee.
+
+### A few things about me
+
+- 🌱 Learning Vietnamese and Danish
+- 🔭 Currently building my dotfiles
+- 💬 Ask me about open source
+- 🎯 Interested in clean code and Linux
+
+### When I'm not coding
+
+- Enjoys manga
+- Usually outside when the weather cooperates
+
+### Currently
+
+- 🔨 Building my dotfiles
+- 📚 Learning Zig and Go
+- 🧪 Exploring automation
+
+### Tech I use
+
+- Perl, Swift & iOS, TypeScript & React, Lua, C & Linux, JavaScript & Node.js
